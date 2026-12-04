@@ -1,0 +1,96 @@
+# AI-Maintained Tech Wiki — Stack Angular 18, Designers Italia, Mappe & 3D
+
+Knowledge base persistente in **Obsidian** mantenuta tramite agenti AI secondo il pattern *Compiled Persistent Wiki* (alternativo al RAG tradizionale), corredata da una **CLI Node.js zero-dipendenze** (`scripts/wiki-cli.mjs`) per la verifica automatica dell'integrità del grafo, l'analisi delle metriche e la ricerca locale.
+
+---
+
+## Perché questo progetto
+
+Nei flussi RAG classici, i documenti grezzi vengono recuperati e risintetizzati da zero a ogni domanda senza accumulare conoscenza. Questo repository implementa invece un'architettura a **tre livelli** in cui ogni fonte viene compilata una volta, collegata al grafo di concetti e guide pratiche, e validata automaticamente da script e test in CI.
+
+```mermaid
+flowchart LR
+    Raw["raw/ (Fonti curate e allegati)"] -->|Ingest| Wiki["wiki/ (Tecnologie, Concetti, Guide)"]
+    Schema["GEMINI.md (Schema e regole)"] -->|Governa| Wiki
+    Wiki --> Index["index.md (Catalogo)"]
+    Wiki --> Log["log.md (Cronologia append-only)"]
+    Wiki --> CLI["scripts/wiki-cli.mjs (lint · stats · search)"]
+    Index --> CLI
+    Raw --> CLI
+```
+
+---
+
+## Dominio coperto
+
+La wiki documenta scelte architetturali e pattern di integrazione per applicazioni web frontend basate su:
+
+* **Core & Reattività:** Angular 18 (`@angular/core`, Signal vs Zone/Zoneless), RxJS 7+, TypeScript 5.4 (`tsconfig` e gestione `lib`).
+* **Design System & Accessibilità PA:** Bootstrap Italia (Designers Italia / UI Kit Italia), `@ng-icons/core` (tree-shaking SVG + Content Security Policy), SweetAlert2 (inclusa valutazione critica su accessibilità e supply-chain `GHSA-mrr8-v49w-3333`).
+* **Visualizzazione Interattiva & Scheduling:** Leaflet (mappe GIS / GeoJSON), Three.js (WebGL/WebGPU), `@fullcalendar/core` (calendari drag & drop) e AOS (animazioni scroll CSS3).
+
+### Guide tecniche principali (`wiki/guide/`)
+* [Integrazione Librerie Imperative in Angular 18](wiki/guide/Integrazione%20Librerie%20Imperative%20in%20Angular%2018.md) — `AfterViewInit`, `NgZone.runOutsideAngular`, `ResizeObserver` e cleanup deterministico con `DestroyRef`.
+* [Angular Signals vs RxJS 7](wiki/guide/Angular%20Signals%20vs%20RxJS%207.md) — criteri pratici tra stato sincrono e flussi asincroni.
+* [Stack UI per Servizi Pubblici Digitali](wiki/guide/Stack%20UI%20per%20Servizi%20Pubblici%20Digitali.md) — allineamento a Designers Italia, CSP e rischi supply-chain.
+* [Gestione dei Target lib in TypeScript 5.4](wiki/guide/Gestione%20dei%20Target%20lib%20in%20TypeScript%205.4.md) — separazione DOM/WebWorker e decoratori legacy vs standard.
+
+---
+
+## Struttura del repository
+
+```text
+.
+├── GEMINI.md                # Schema operativo (regole YAML, workflow Ingest / Query / Lint)
+├── index.md                 # Catalogo completo della wiki (Guide, Concetti, Tecnologie)
+├── log.md                   # Registro cronologico parsabile delle operazioni
+├── package.json             # Script npm e configurazione ESM (Node >= 20, zero dipendenze)
+├── raw/
+│   ├── stack/               # 10 estratti tecnici curati delle librerie dello stack
+│   └── assets/              # Directory dedicata agli allegati locali
+├── wiki/
+│   ├── tecnologie/          # 10 schede tecnologiche con riferimento alle fonti in raw/
+│   ├── concetti/            # 7 nodi concettuali trasversali
+│   └── guide/               # 4 guide e confronti architetturali originali
+├── scripts/
+│   ├── wiki-core.mjs        # Parser frontmatter/wikilink, motore lint, stats e search
+│   └── wiki-cli.mjs         # Interfaccia CLI
+├── tests/
+│   └── wiki-core.test.mjs   # Suite test con node:test
+└── .github/workflows/
+    └── wiki-ci.yml          # Pipeline CI (test + lint + stats)
+```
+
+---
+
+## Tooling CLI e Test (Zero dipendenze)
+
+Richiede **Node.js >= 20** (nessun `npm install` necessario).
+
+```bash
+# Esegue la suite di test unitari e di integrazione
+npm test
+
+# Verifica frontmatter YAML, wikilink rotti, pagine orfane, fonti mancanti e allineamento con index.md
+npm run lint
+
+# Stampa statistiche del grafo (nodi per tipo, grado dei link, hub principali)
+npm run stats
+
+# Cerca per titolo, tag o contenuto su wiki/ e raw/
+npm run search -- "Signals"
+```
+
+È inoltre supportato l'output strutturato JSON per automazioni e pipeline:
+
+```bash
+node scripts/wiki-cli.mjs lint --json
+node scripts/wiki-cli.mjs stats --json
+```
+
+---
+
+## Workflow con Obsidian e AI CLI
+
+1. **Aprire come Vault Obsidian:** puntare Obsidian alla root del repository per navigare *Vista Grafo*, *Backlink* e *Proprietà YAML* (il file personale `.obsidian/workspace.json` è escluso da Git via `.gitignore`).
+2. **Aggiungere conoscenza (`Ingest` / `Query`):** seguire il flusso documentato in [`GEMINI.md`](GEMINI.md) e validare sempre le modifiche con `npm run lint` e `npm test`.
