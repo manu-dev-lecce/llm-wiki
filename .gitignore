@@ -1,0 +1,13 @@
+# Stato locale dell'editor Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Dipendenze e log locali
+node_modules/
+*.log
+
+# File temporanei di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
