@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 840" width="1280" height="840" role="img" aria-label="Grafo della knowledge base">
+  <rect width="1280" height="840" rx="18" fill="#0f172a" />
+  <text x="640" y="42" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Grafo della Knowledge Base — Stack Angular PA, Mappe e 3D</text>
+  <g>
+    <circle cx="430" cy="76" r="6" fill="#38bdf8" />
+    <text x="444" y="80" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Tecnologie (10)</text>
+    <circle cx="605" cy="76" r="6" fill="#a78bfa" />
+    <text x="619" y="80" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Concetti (7)</text>
+    <circle cx="760" cy="76" r="6" fill="#34d399" />
+    <text x="774" y="80" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Guide (5)</text>
+    <text x="1244" y="814" text-anchor="end" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">22 nodi · 150 collegamenti diretti</text>
+  </g>
+  <g>
+    <path d="M 325 130.0 C 413.75 130.0, 413.75 258.3, 502.5 258.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 130.0 C 413.75 130.0, 413.75 351.7, 502.5 351.7" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 130.0 Q 55 340.0 95 550.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 130.0 Q 55 445.0 95 760.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 130.0 Q 55 305.0 95 480.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 130.0 C 625 130.0, 625 315.0, 925 315.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 130.0 C 625 130.0, 625 575.0, 925 575.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 130.0 C 625 130.0, 625 185.0, 925 185.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 200.0 C 413.75 200.0, 413.75 165.0, 502.5 165.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 200.0 Q 55 165.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 200.0 Q 55 235.0 95 270.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 200.0 C 625 200.0, 625 575.0, 925 575.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 270.0 C 413.75 270.0, 413.75 445.0, 502.5 445.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 270.0 C 413.75 270.0, 413.75 538.3, 502.5 538.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 270.0 C 413.75 270.0, 413.75 165.0, 502.5 165.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 270.0 Q 55 375.0 95 480.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 270.0 Q 55 445.0 95 620.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 270.0 Q 55 235.0 95 200.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 270.0 C 625 270.0, 625 705.0, 925 705.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 270.0 C 625 270.0, 625 185.0, 925 185.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 340.0 C 413.75 340.0, 413.75 725.0, 502.5 725.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 340.0 C 413.75 340.0, 413.75 258.3, 502.5 258.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 340.0 Q 55 235.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 340.0 Q 55 550.0 95 760.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 340.0 C 625 340.0, 625 575.0, 925 575.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 410.0 C 413.75 410.0, 413.75 725.0, 502.5 725.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 410.0 C 413.75 410.0, 413.75 351.7, 502.5 351.7" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 410.0 Q 55 270.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 410.0 Q 55 585.0 95 760.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 410.0 C 625 410.0, 625 575.0, 925 575.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 480.0 C 413.75 480.0, 413.75 445.0, 502.5 445.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 480.0 Q 55 305.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 480.0 Q 55 375.0 95 270.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 480.0 C 625 480.0, 625 705.0, 925 705.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 550.0 C 413.75 550.0, 413.75 258.3, 502.5 258.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 550.0 Q 55 340.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 550.0 Q 55 655.0 95 760.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 550.0 C 625 550.0, 625 315.0, 925 315.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 620.0 Q 55 445.0 95 270.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 620.0 C 413.75 620.0, 413.75 538.3, 502.5 538.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 620.0 C 413.75 620.0, 413.75 445.0, 502.5 445.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 620.0 Q 55 375.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 620.0 C 625 620.0, 625 705.0, 925 705.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 690.0 C 413.75 690.0, 413.75 631.7, 502.5 631.7" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 690.0 C 413.75 690.0, 413.75 725.0, 502.5 725.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 690.0 C 413.75 690.0, 413.75 351.7, 502.5 351.7" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 690.0 Q 55 410.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 690.0 Q 55 725.0 95 760.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 690.0 C 625 690.0, 625 575.0, 925 575.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 760.0 Q 55 725.0 95 690.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 760.0 Q 55 585.0 95 410.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 760.0 C 413.75 760.0, 413.75 351.7, 502.5 351.7" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 760.0 C 413.75 760.0, 413.75 258.3, 502.5 258.3" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 325 760.0 C 625 760.0, 625 445.0, 925 445.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 760.0 Q 55 445.0 95 130.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 95 760.0 Q 55 655.0 95 550.0" fill="none" stroke="#38bdf8" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 165.0 C 413.75 165.0, 413.75 200.0, 325 200.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 165.0 C 413.75 165.0, 413.75 270.0, 325 270.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 165.0 C 413.75 165.0, 413.75 130.0, 325 130.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 165.0 C 851.25 165.0, 851.25 575.0, 925 575.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 258.3 C 413.75 258.3, 413.75 130.0, 325 130.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 258.3 C 413.75 258.3, 413.75 550.0, 325 550.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 258.3 C 413.75 258.3, 413.75 760.0, 325 760.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 258.3 C 413.75 258.3, 413.75 340.0, 325 340.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 258.3 C 851.25 258.3, 851.25 315.0, 925 315.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 258.3 C 851.25 258.3, 851.25 575.0, 925 575.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 760.0, 325 760.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 130.0, 325 130.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 550.0, 325 550.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 340.0, 325 340.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 620.0, 325 620.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 690.0, 325 690.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 351.7 C 413.75 351.7, 413.75 410.0, 325 410.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 351.7 C 851.25 351.7, 851.25 445.0, 925 445.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 445.0 C 413.75 445.0, 413.75 270.0, 325 270.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 445.0 C 413.75 445.0, 413.75 480.0, 325 480.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 445.0 C 413.75 445.0, 413.75 620.0, 325 620.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 445.0 Q 815 491.7 777.5 538.3" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 445.0 Q 815 305.0 777.5 165.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 445.0 C 851.25 445.0, 851.25 705.0, 925 705.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 538.3 C 413.75 538.3, 413.75 620.0, 325 620.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 538.3 C 413.75 538.3, 413.75 270.0, 325 270.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 538.3 Q 815 491.7 777.5 445.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 538.3 C 851.25 538.3, 851.25 705.0, 925 705.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 631.7 C 413.75 631.7, 413.75 690.0, 325 690.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 631.7 C 413.75 631.7, 413.75 130.0, 325 130.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 631.7 C 413.75 631.7, 413.75 760.0, 325 760.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 631.7 Q 815 678.3 777.5 725.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 631.7 C 851.25 631.7, 851.25 575.0, 925 575.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 725.0 C 413.75 725.0, 413.75 410.0, 325 410.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 725.0 C 413.75 725.0, 413.75 340.0, 325 340.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 502.5 725.0 C 413.75 725.0, 413.75 690.0, 325 690.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 725.0 Q 815 678.3 777.5 631.7" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 725.0 Q 815 538.3 777.5 351.7" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 777.5 725.0 C 851.25 725.0, 851.25 575.0, 925 575.0" fill="none" stroke="#a78bfa" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 130.0, 325 130.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 410.0, 325 410.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 340.0, 325 340.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 690.0, 325 690.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 270.0, 325 270.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 620.0, 325 620.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 185.0 Q 1255 445.0 1215 705.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 480.0, 325 480.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 550.0, 325 550.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 185.0 Q 1255 250.0 1215 315.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 185.0 Q 1255 380.0 1215 575.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 200.0, 325 200.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 185.0 Q 1255 315.0 1215 445.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 625 185.0, 625 760.0, 325 760.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 851.25 185.0, 851.25 258.3, 777.5 258.3" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 851.25 185.0, 851.25 445.0, 777.5 445.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 851.25 185.0, 851.25 725.0, 777.5 725.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 851.25 185.0, 851.25 631.7, 777.5 631.7" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 185.0 C 851.25 185.0, 851.25 538.3, 777.5 538.3" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 625 315.0, 625 130.0, 325 130.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 625 315.0, 625 550.0, 325 550.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 625 315.0, 625 410.0, 325 410.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 625 315.0, 625 340.0, 325 340.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 625 315.0, 625 690.0, 325 690.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 315.0 C 851.25 315.0, 851.25 258.3, 777.5 258.3" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 315.0 Q 1255 445.0 1215 575.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 760.0, 325 760.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 130.0, 325 130.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 550.0, 325 550.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 340.0, 325 340.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 620.0, 325 620.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 480.0, 325 480.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 690.0, 325 690.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 625 445.0, 625 410.0, 325 410.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 445.0 C 851.25 445.0, 851.25 351.7, 777.5 351.7" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 410.0, 325 410.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 690.0, 325 690.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 340.0, 325 340.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 200.0, 325 200.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 270.0, 325 270.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 625 575.0, 625 130.0, 325 130.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 851.25 575.0, 851.25 258.3, 777.5 258.3" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 851.25 575.0, 851.25 631.7, 777.5 631.7" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 851.25 575.0, 851.25 725.0, 777.5 725.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 575.0 C 851.25 575.0, 851.25 165.0, 777.5 165.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 1215 575.0 Q 1255 445.0 1215 315.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 130.0, 325 130.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 270.0, 325 270.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 480.0, 325 480.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 620.0, 325 620.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 340.0, 325 340.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 410.0, 325 410.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 625 705.0, 625 200.0, 325 200.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 851.25 705.0, 851.25 445.0, 777.5 445.0" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+    <path d="M 925 705.0 C 851.25 705.0, 851.25 538.3, 777.5 538.3" fill="none" stroke="#34d399" stroke-width="1.35" stroke-opacity="0.34" />
+  </g>
+  <g>
+    <g>
+      <rect x="95.0" y="109.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="134.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Angular Core</text>
+    </g>
+    <g>
+      <rect x="95.0" y="179.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="204.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">AOS</text>
+    </g>
+    <g>
+      <rect x="95.0" y="249.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="274.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Bootstrap Italia</text>
+    </g>
+    <g>
+      <rect x="95.0" y="319.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="344.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">FullCalendar Core</text>
+    </g>
+    <g>
+      <rect x="95.0" y="389.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="414.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Leaflet</text>
+    </g>
+    <g>
+      <rect x="95.0" y="459.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="484.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">ng-icons Core</text>
+    </g>
+    <g>
+      <rect x="95.0" y="529.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="554.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">RxJS</text>
+    </g>
+    <g>
+      <rect x="95.0" y="599.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="624.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">SweetAlert2</text>
+    </g>
+    <g>
+      <rect x="95.0" y="669.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="694.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Three.js</text>
+    </g>
+    <g>
+      <rect x="95.0" y="739.0" width="230" height="42" rx="10" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.6" />
+      <text x="210" y="764.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+    </g>
+    <g>
+      <rect x="502.5" y="141.0" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="161.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Animazioni e Interazioni</text><text x="640" y="177.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Scroll</text>
+    </g>
+    <g>
+      <rect x="502.5" y="234.3" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="254.3" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Architettura Frontend e</text><text x="640" y="270.3" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Reattività</text>
+    </g>
+    <g>
+      <rect x="502.5" y="327.7" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="347.7" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Configurazione TypeScript e</text><text x="640" y="363.7" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Tipizzazione</text>
+    </g>
+    <g>
+      <rect x="502.5" y="421.0" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="441.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Design System e Accessibilità</text><text x="640" y="457.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">PA</text>
+    </g>
+    <g>
+      <rect x="502.5" y="514.3" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="534.3" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Feedback Utente e Modali</text><text x="640" y="550.3" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Accessibili</text>
+    </g>
+    <g>
+      <rect x="502.5" y="607.7" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="635.7" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Grafica 3D e WebGL</text>
+    </g>
+    <g>
+      <rect x="502.5" y="701.0" width="275" height="48" rx="10" fill="#261a47" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="640" y="721.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Mappe GIS e Visualizzazione</text><text x="640" y="737.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Dati</text>
+    </g>
+    <g>
+      <rect x="925.0" y="159.0" width="290" height="52" rx="10" fill="#0b3327" stroke="#34d399" stroke-width="1.6" />
+      <text x="1070" y="181.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">ADR-001 Architettura Portale</text><text x="1070" y="197.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Territoriale PA</text>
+    </g>
+    <g>
+      <rect x="925.0" y="289.0" width="290" height="52" rx="10" fill="#0b3327" stroke="#34d399" stroke-width="1.6" />
+      <text x="1070" y="319.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">Angular Signals vs RxJS 7</text>
+    </g>
+    <g>
+      <rect x="925.0" y="419.0" width="290" height="52" rx="10" fill="#0b3327" stroke="#34d399" stroke-width="1.6" />
+      <text x="1070" y="441.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Gestione dei Target lib in</text><text x="1070" y="457.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">TypeScript 5.4</text>
+    </g>
+    <g>
+      <rect x="925.0" y="549.0" width="290" height="52" rx="10" fill="#0b3327" stroke="#34d399" stroke-width="1.6" />
+      <text x="1070" y="571.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Integrazione Librerie</text><text x="1070" y="587.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Imperative in Angular 18</text>
+    </g>
+    <g>
+      <rect x="925.0" y="679.0" width="290" height="52" rx="10" fill="#0b3327" stroke="#34d399" stroke-width="1.6" />
+      <text x="1070" y="701.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Stack UI per Servizi Pubblici</text><text x="1070" y="717.0" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Digitali</text>
+    </g>
+  </g>
+</svg>

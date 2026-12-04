@@ -14,10 +14,14 @@ flowchart LR
     Schema["GEMINI.md (Schema e regole)"] -->|Governa| Wiki
     Wiki --> Index["index.md (Catalogo)"]
     Wiki --> Log["log.md (Cronologia append-only)"]
-    Wiki --> CLI["scripts/wiki-cli.mjs (lint · stats · search)"]
+    Wiki --> CLI["scripts/wiki-cli.mjs (lint · stats · graph · search)"]
     Index --> CLI
     Raw --> CLI
 ```
+
+### Grafo delle relazioni compilate
+
+![Grafo della Knowledge Base](raw/assets/wiki-graph.svg)
 
 ---
 
@@ -30,6 +34,7 @@ La wiki documenta scelte architetturali e pattern di integrazione per applicazio
 * **Visualizzazione Interattiva & Scheduling:** Leaflet (mappe GIS / GeoJSON), Three.js (WebGL/WebGPU), `@fullcalendar/core` (calendari drag & drop) e AOS (animazioni scroll CSS3).
 
 ### Guide tecniche principali (`wiki/guide/`)
+* [ADR-001 Architettura Portale Territoriale PA](wiki/guide/ADR-001%20Architettura%20Portale%20Territoriale%20PA.md) — decisione architetturale end-to-end su Angular 18, Bootstrap Italia, ng-icons CSP, Leaflet, Three.js e FullCalendar.
 * [Integrazione Librerie Imperative in Angular 18](wiki/guide/Integrazione%20Librerie%20Imperative%20in%20Angular%2018.md) — `AfterViewInit`, `NgZone.runOutsideAngular`, `ResizeObserver` e cleanup deterministico con `DestroyRef`.
 * [Angular Signals vs RxJS 7](wiki/guide/Angular%20Signals%20vs%20RxJS%207.md) — criteri pratici tra stato sincrono e flussi asincroni.
 * [Stack UI per Servizi Pubblici Digitali](wiki/guide/Stack%20UI%20per%20Servizi%20Pubblici%20Digitali.md) — allineamento a Designers Italia, CSP e rischi supply-chain.
@@ -46,12 +51,12 @@ La wiki documenta scelte architetturali e pattern di integrazione per applicazio
 ├── log.md                   # Registro cronologico parsabile delle operazioni
 ├── package.json             # Script npm e configurazione ESM (Node >= 20, zero dipendenze)
 ├── raw/
-│   ├── stack/               # 10 estratti tecnici curati delle librerie dello stack
-│   └── assets/              # Directory dedicata agli allegati locali
+│   ├── stack/               # 11 estratti tecnici e specifiche curate
+│   └── assets/              # Allegati locali e grafo SVG generato (`wiki-graph.svg`)
 ├── wiki/
 │   ├── tecnologie/          # 10 schede tecnologiche con riferimento alle fonti in raw/
 │   ├── concetti/            # 7 nodi concettuali trasversali
-│   └── guide/               # 4 guide e confronti architetturali originali
+│   └── guide/               # 5 guide, ADR e confronti architetturali originali
 ├── scripts/
 │   ├── wiki-core.mjs        # Parser frontmatter/wikilink, motore lint, stats e search
 │   └── wiki-cli.mjs         # Interfaccia CLI
@@ -76,6 +81,9 @@ npm run lint
 
 # Stampa statistiche del grafo (nodi per tipo, grado dei link, hub principali)
 npm run stats
+
+# Rigenera il grafo visuale SVG in raw/assets/wiki-graph.svg
+npm run graph
 
 # Cerca per titolo, tag o contenuto su wiki/ e raw/
 npm run search -- "Signals"

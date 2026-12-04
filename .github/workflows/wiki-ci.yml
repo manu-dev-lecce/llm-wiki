@@ -26,3 +26,6 @@ jobs:
 
       - name: Print wiki graph stats
         run: npm run stats
+
+      - name: Verify SVG graph generation
+        run: node scripts/wiki-cli.mjs graph --out /tmp/wiki-graph.svg
