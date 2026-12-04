@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import {
+  buildGraphSvg,
   computeStats,
   extractWikilinks,
   lintVault,
@@ -136,4 +137,16 @@ test('lintVault rileva intestazioni log.md non conformi e la CLI gestisce opzion
     () => execFileSync(process.execPath, [cliPath, 'lint', '--root', dir], { stdio: 'pipe' }),
     (err) => err.status === 1
   );
+
+  const svgOut = path.join(dir, 'raw', 'assets', 'graph.svg');
+  const graphJson = JSON.parse(
+    execFileSync(process.execPath, [cliPath, 'graph', '--root', dir, '--out', svgOut, '--json'], { encoding: 'utf8' })
+  );
+  assert.equal(graphJson.nodeCount, 1);
+  const svgContent = fs.readFileSync(svgOut, 'utf8');
+  assert.ok(svgContent.startsWith('<svg '));
+  assert.ok(svgContent.includes('RxJS'));
+
+  const directGraph = buildGraphSvg(dir);
+  assert.equal(directGraph.nodeCount, 1);
 });

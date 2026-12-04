@@ -455,3 +455,160 @@ export function searchVault(rootDir, query, options = {}) {
     .sort((a, b) => b.score - a.score || a.path.localeCompare(b.path))
     .slice(0, limit);
 }
+
+const GRAPH_PALETTE = {
+  tecnologia: { stroke: '#38bdf8', fill: '#0c2d48', badge: '#38bdf8', label: 'Tecnologie' },
+  concetto: { stroke: '#a78bfa', fill: '#261a47', badge: '#a78bfa', label: 'Concetti' },
+  guida: { stroke: '#34d399', fill: '#0b3327', badge: '#34d399', label: 'Guide' },
+};
+
+function escapeXml(text) {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+function wrapLabel(text, maxChars = 28) {
+  if (text.length <= maxChars) {
+    return [text];
+  }
+  const words = text.split(' ');
+  const lines = [];
+  let current = '';
+  for (const word of words) {
+    const candidate = current ? `${current} ${word}` : word;
+    if (candidate.length <= maxChars) {
+      current = candidate;
+    } else {
+      if (current) lines.push(current);
+      current = word;
+    }
+  }
+  if (current) lines.push(current);
+  return lines.slice(0, 2);
+}
+
+function layoutColumnNodes(notes, type, cx, width, height, topY, bottomY) {
+  const filtered = notes
+    .filter((n) => n.parsed.data.type === type)
+    .sort((a, b) => a.baseName.localeCompare(b.baseName));
+  const count = filtered.length;
+  const step = count > 1 ? (bottomY - topY) / (count - 1) : 0;
+
+  return filtered.map((note, idx) => ({
+    name: note.baseName,
+    type,
+    cx,
+    cy: count === 1 ? (topY + bottomY) / 2 : topY + idx * step,
+    width,
+    height,
+    links: note.links,
+  }));
+}
+
+function buildEdgePath(source, target) {
+  if (source.cx === target.cx) {
+    const bend = source.type === 'tecnologia' ? -155 : source.type === 'guida' ? 185 : 175;
+    const xEdge = source.cx + (bend < 0 ? -source.width / 2 : source.width / 2);
+    const ctrlX = source.cx + bend;
+    const ctrlY = (source.cy + target.cy) / 2;
+    return `M ${xEdge} ${source.cy.toFixed(1)} Q ${ctrlX} ${ctrlY.toFixed(1)} ${xEdge} ${target.cy.toFixed(1)}`;
+  }
+
+  const goingRight = target.cx > source.cx;
+  const x1 = source.cx + (goingRight ? source.width / 2 : -source.width / 2);
+  const x2 = target.cx + (goingRight ? -target.width / 2 : target.width / 2);
+  const mx = (x1 + x2) / 2;
+  return `M ${x1} ${source.cy.toFixed(1)} C ${mx} ${source.cy.toFixed(1)}, ${mx} ${target.cy.toFixed(1)}, ${x2} ${target.cy.toFixed(1)}`;
+}
+
+/**
+ * Generate a self-contained SVG visualization of the wiki knowledge graph.
+ * @param {string} rootDir
+ * @returns {{ svg: string, nodeCount: number, edgeCount: number }}
+ */
+export function buildGraphSvg(rootDir) {
+  const notes = loadWikiNotes(rootDir);
+  const width = 1280;
+  const height = 840;
+
+  const techNodes = layoutColumnNodes(notes, 'tecnologia', 210, 230, 42, 130, 760);
+  const conceptNodes = layoutColumnNodes(notes, 'concetto', 640, 275, 48, 165, 725);
+  const guideNodes = layoutColumnNodes(notes, 'guida', 1070, 290, 52, 185, 705);
+  const allNodes = [...techNodes, ...conceptNodes, ...guideNodes];
+  const nodeMap = new Map(allNodes.map((node) => [node.name, node]));
+
+  const edges = [];
+  for (const source of allNodes) {
+    for (const targetName of source.links) {
+      const target = nodeMap.get(targetName);
+      if (!target || target.name === source.name) {
+        continue;
+      }
+      edges.push({ source, target });
+    }
+  }
+
+  const edgeSvg = edges
+    .map(({ source, target }) => {
+      const color = GRAPH_PALETTE[source.type]?.stroke ?? '#94a3b8';
+      return `    <path d="${buildEdgePath(source, target)}" fill="none" stroke="${color}" stroke-width="1.35" stroke-opacity="0.34" />`;
+    })
+    .join('\n');
+
+  const nodeSvg = allNodes
+    .map((node) => {
+      const palette = GRAPH_PALETTE[node.type];
+      const x = (node.cx - node.width / 2).toFixed(1);
+      const y = (node.cy - node.height / 2).toFixed(1);
+      const lines = wrapLabel(node.name, node.type === 'tecnologia' ? 24 : 30);
+      const textSvg = lines.length === 1
+        ? `<text x="${node.cx}" y="${(node.cy + 4).toFixed(1)}" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">${escapeXml(lines[0])}</text>`
+        : `<text x="${node.cx}" y="${(node.cy - 4).toFixed(1)}" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">${escapeXml(lines[0])}</text><text x="${node.cx}" y="${(node.cy + 12).toFixed(1)}" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">${escapeXml(lines[1])}</text>`;
+
+      return [
+        `    <g>`,
+        `      <rect x="${x}" y="${y}" width="${node.width}" height="${node.height}" rx="10" fill="${palette.fill}" stroke="${palette.stroke}" stroke-width="1.6" />`,
+        `      ${textSvg}`,
+        `    </g>`,
+      ].join('\n');
+    })
+    .join('\n');
+
+  const legendItems = [
+    { x: 430, type: 'tecnologia', count: techNodes.length },
+    { x: 605, type: 'concetto', count: conceptNodes.length },
+    { x: 760, type: 'guida', count: guideNodes.length },
+  ]
+    .map(({ x, type, count }) => {
+      const palette = GRAPH_PALETTE[type];
+      return [
+        `    <circle cx="${x}" cy="76" r="6" fill="${palette.badge}" />`,
+        `    <text x="${x + 14}" y="80" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">${palette.label} (${count})</text>`,
+      ].join('\n');
+    })
+    .join('\n');
+
+  const svg = [
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="Grafo della knowledge base">`,
+    `  <rect width="${width}" height="${height}" rx="18" fill="#0f172a" />`,
+    `  <text x="${width / 2}" y="42" text-anchor="middle" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Grafo della Knowledge Base — Stack Angular PA, Mappe e 3D</text>`,
+    `  <g>`,
+    legendItems,
+    `    <text x="${width - 36}" y="814" text-anchor="end" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">${allNodes.length} nodi · ${edges.length} collegamenti diretti</text>`,
+    `  </g>`,
+    `  <g>`,
+    edgeSvg,
+    `  </g>`,
+    `  <g>`,
+    nodeSvg,
+    `  </g>`,
+    `</svg>`,
+    '',
+  ].join('\n');
+
+  return { svg, nodeCount: allNodes.length, edgeCount: edges.length };
+}
