@@ -1,0 +1,15 @@
+# Registro delle Operazioni (Log)
+
+Registro cronologico append-only delle operazioni eseguite sulla wiki. Formato parsabile: `## [YYYY-MM-DD] <operazione> | <titolo>`.
+
+## [2026-12-04] curate | Sostituito dump raw con 10 fonti tecniche curate in raw/stack/
+Rimossi gli 87 file ripetitivi `lib.*.d.ts.md`, i dump completi `.d.ts` e i contenuti rumorosi/NSFW, mantenendo estratti tecnici verificati per ciascuna tecnologia dello stack e preservando `raw/assets/README.md`.
+
+## [2026-12-04] ingest | Ricostruite 10 schede tecnologiche e 7 nodi concettuali
+Eliminate le 91 schede boilerplate `TypeScript Lib: ...`, riscritte in italiano le schede in `wiki/tecnologie/` con frontmatter standardizzato (`sources`) e consolidati i concetti trasversali in `wiki/concetti/`.
+
+## [2026-12-04] query | Aggiunte 4 guide architetturali in wiki/guide/
+Compilate quattro sintesi pratiche su integrazione di librerie imperative in Angular 18, Angular Signals vs RxJS 7, stack UI per la PA italiana e gestione dei target `lib` in TypeScript 5.4.
+
+## [2026-12-04] lint | Validazione completa con CLI (21 pagine, 0 errori, 4 test superati)
+Eseguiti `npm test` e `npm run lint` tramite `scripts/wiki-cli.mjs`: nessuna pagina orfana, nessun wikilink rotto, completo allineamento tra `wiki/`, `raw/stack/` e `index.md`.
