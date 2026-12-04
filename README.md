@@ -1,5 +1,7 @@
 # AI-Maintained Tech Wiki — Stack Angular 18, Designers Italia, Mappe & 3D
 
+[![Wiki CI](https://github.com/manu-dev-lecce/llm-wiki/actions/workflows/wiki-ci.yml/badge.svg)](https://github.com/manu-dev-lecce/llm-wiki/actions/workflows/wiki-ci.yml)
+
 Knowledge base persistente in **Obsidian** mantenuta tramite agenti AI secondo il pattern *Compiled Persistent Wiki* (alternativo al RAG tradizionale), corredata da una **CLI Node.js zero-dipendenze** (`scripts/wiki-cli.mjs`) per la verifica automatica dell'integrità del grafo, l'analisi delle metriche e la ricerca locale.
 
 ---
