@@ -23,4 +23,4 @@ sources: [raw/stack/angular-core-18.md]
 ## Collegamenti
 - Concetti: [[Architettura Frontend e Reattività]], [[Configurazione TypeScript e Tipizzazione]]
 - Dipendenze correlate: [[RxJS]], [[TypeScript]], [[ng-icons Core]]
-- Guide pratiche: [[Angular Signals vs RxJS 7]], [[Integrazione Librerie Imperative in Angular 18]]
+- Guide pratiche: [[Angular Signals vs RxJS 7]], [[Integrazione Librerie Imperative in Angular 18]], [[ADR-001 Architettura Portale Territoriale PA]]

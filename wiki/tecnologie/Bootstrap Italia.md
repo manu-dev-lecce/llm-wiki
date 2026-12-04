@@ -21,4 +21,4 @@ L'inclusione dei bundle JS di Bootstrap Italia va coordinata con i componenti An
 ## Collegamenti
 - Concetti: [[Design System e Accessibilità PA]], [[Feedback Utente e Modali Accessibili]], [[Animazioni e Interazioni Scroll]]
 - Tecnologie correlate: [[ng-icons Core]], [[SweetAlert2]], [[AOS]]
-- Guide pratiche: [[Stack UI per Servizi Pubblici Digitali]]
+- Guide pratiche: [[Stack UI per Servizi Pubblici Digitali]], [[ADR-001 Architettura Portale Territoriale PA]]

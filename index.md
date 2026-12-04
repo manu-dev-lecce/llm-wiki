@@ -4,6 +4,7 @@ Catalogo completo delle pagine presenti in `wiki/`, suddiviso per livello di ast
 
 ## Guide e Sintesi Architetturali
 
+- [[ADR-001 Architettura Portale Territoriale PA]] - Decisione architetturale end-to-end per integrare mappa Leaflet, calendario, vista 3D e UI PA conforme WCAG/CSP.
 - [[Integrazione Librerie Imperative in Angular 18]] - Pattern pratici (`AfterViewInit`, `NgZone.runOutsideAngular`, `ResizeObserver`, `DestroyRef`) per Leaflet, Three.js, FullCalendar e AOS.
 - [[Angular Signals vs RxJS 7]] - Criteri di scelta tra Signal (`signal`, `computed`, `effect`) e stream Observable in Angular 18.
 - [[Stack UI per Servizi Pubblici Digitali]] - Architettura UI per portali PA con Bootstrap Italia, ng-icons (CSP) e audit critico di SweetAlert2.
