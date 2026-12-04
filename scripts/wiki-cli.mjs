@@ -1,6 +1,8 @@
 import path from 'node:path';
 import { computeStats, lintVault, searchVault } from './wiki-core.mjs';
 
+const VALID_SCOPES = new Set(['all', 'wiki', 'raw']);
+
 function parseCliArgs(argv) {
   const positional = [];
   let rootDir = process.cwd();
@@ -11,18 +13,29 @@ function parseCliArgs(argv) {
     const arg = argv[i];
     if (arg === '--json') {
       json = true;
-    } else if (arg === '--root' && argv[i + 1]) {
+    } else if (arg === '--help' || arg === '-h') {
+      return { command: 'help', rest: [], rootDir, json, scope, error: null };
+    } else if (arg === '--root') {
+      if (!argv[i + 1] || argv[i + 1].startsWith('--')) {
+        return { command: null, rest: [], rootDir, json, scope, error: 'Valore mancante per --root' };
+      }
       rootDir = path.resolve(argv[i + 1]);
       i += 1;
-    } else if (arg === '--scope' && argv[i + 1]) {
-      scope = argv[i + 1];
+    } else if (arg === '--scope') {
+      const next = argv[i + 1];
+      if (!next || !VALID_SCOPES.has(next)) {
+        return { command: null, rest: [], rootDir, json, scope, error: 'Valore non valido per --scope (atteso: all, wiki, raw)' };
+      }
+      scope = next;
       i += 1;
+    } else if (arg.startsWith('-')) {
+      return { command: null, rest: [], rootDir, json, scope, error: `Opzione sconosciuta: "${arg}"` };
     } else {
       positional.push(arg);
     }
   }
 
-  return { command: positional[0] ?? 'help', rest: positional.slice(1), rootDir, json, scope };
+  return { command: positional[0] ?? 'help', rest: positional.slice(1), rootDir, json, scope, error: null };
 }
 
 function printLintResult(result, json) {
@@ -97,7 +110,13 @@ Opzioni:
   --json                Stampa output strutturato JSON`);
 }
 
-const { command, rest, rootDir, json, scope } = parseCliArgs(process.argv.slice(2));
+const { command, rest, rootDir, json, scope, error: argError } = parseCliArgs(process.argv.slice(2));
+
+if (argError) {
+  console.error(`Errore: ${argError}\n`);
+  printHelp();
+  process.exit(1);
+}
 
 const handlers = {
   lint() {

@@ -93,4 +93,11 @@ node scripts/wiki-cli.mjs stats --json
 ## Workflow con Obsidian e AI CLI
 
 1. **Aprire come Vault Obsidian:** puntare Obsidian alla root del repository per navigare *Vista Grafo*, *Backlink* e *Proprietà YAML* (il file personale `.obsidian/workspace.json` è escluso da Git via `.gitignore`).
-2. **Aggiungere conoscenza (`Ingest` / `Query`):** seguire il flusso documentato in [`GEMINI.md`](GEMINI.md) e validare sempre le modifiche con `npm run lint` e `npm test`.
+2. **Consultare e aggiornare la conoscenza:** esplorare [`index.md`](index.md) e [`log.md`](log.md), seguire il flusso `Ingest` / `Query` / `Lint` in [`GEMINI.md`](GEMINI.md) e validare sempre le modifiche con `npm run lint` e `npm test`.
+
+---
+
+## Licenza
+
+Distribuito sotto licenza MIT — vedi [`LICENSE`](LICENSE).
+

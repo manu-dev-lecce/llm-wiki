@@ -1,0 +1,2 @@
+# Normalizza i fine riga in LF tra Windows e CI Linux
+* text=auto eol=lf

@@ -76,17 +76,14 @@ export function parseFrontmatter(content) {
     return { hasFrontmatter: false, data: {}, body: normalized, errors: ['Frontmatter YAML mancante'] };
   }
 
-  const endIndex = normalized.indexOf('\n---\n', 4);
-  const closingOnly = endIndex === -1 && normalized.endsWith('\n---')
-    ? normalized.length - 4
-    : endIndex;
-
-  if (closingOnly === -1) {
+  const afterOpen = normalized.slice(4);
+  const closeMatch = /^---\s*$/m.exec(afterOpen);
+  if (!closeMatch) {
     return { hasFrontmatter: false, data: {}, body: normalized, errors: ['Frontmatter YAML non chiuso'] };
   }
 
-  const rawBlock = normalized.slice(4, closingOnly);
-  const body = normalized.slice(closingOnly + 5);
+  const rawBlock = afterOpen.slice(0, closeMatch.index);
+  const body = afterOpen.slice(closeMatch.index + closeMatch[0].length).replace(/^\n/, '');
   const data = {};
   const errors = [];
   let currentListKey = null;
@@ -297,9 +294,28 @@ export function lintVault(rootDir) {
     }
   }
 
+  const schemaPath = path.join(rootDir, 'GEMINI.md');
+  if (!fs.existsSync(schemaPath)) {
+    warnings.push('File GEMINI.md non trovato nella root del vault');
+  }
+
   const logPath = path.join(rootDir, 'log.md');
   if (!fs.existsSync(logPath)) {
     errors.push('File log.md mancante nella root del vault');
+  } else {
+    const logHeadings = fs
+      .readFileSync(logPath, 'utf8')
+      .split(/\r?\n/)
+      .filter((line) => line.startsWith('## '));
+    const logPattern = /^## \[\d{4}-\d{2}-\d{2}\] [a-z-]+ \| .+$/;
+    for (const heading of logHeadings) {
+      if (!logPattern.test(heading)) {
+        errors.push(`log.md: intestazione non conforme al formato "## [YYYY-MM-DD] <op> | <titolo>" -> "${heading}"`);
+      }
+    }
+    if (logHeadings.length === 0) {
+      warnings.push('log.md non contiene ancora voci operative');
+    }
   }
 
   return {

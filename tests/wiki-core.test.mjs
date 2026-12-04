@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -33,6 +34,10 @@ test('parseFrontmatter gestisce liste inline, multilinea e segnala frontmatter m
   const multiline = parseFrontmatter('---\ntitle: Multi\ntags:\n  - one\n  - two\n---\nCorpo');
   assert.deepEqual(multiline.data.tags, ['one', 'two']);
 
+  const emptyBlock = parseFrontmatter('---\n---\nCorpo');
+  assert.equal(emptyBlock.hasFrontmatter, true);
+  assert.equal(emptyBlock.body, 'Corpo');
+
   const missing = parseFrontmatter('# Solo titolo');
   assert.equal(missing.hasFrontmatter, false);
   assert.equal(missing.errors.length, 1);
@@ -52,6 +57,7 @@ test('extractWikilinks supporta alias/ancore e ignora blocchi e span di codice',
 
 test('lintVault supera un vault coerente e rileva link rotti, file non indicizzati e fonti mancanti', (t) => {
   const validDir = createTempVault(t, {
+    'GEMINI.md': '# Schema',
     'raw/stack/angular.md': '# Angular',
     'index.md': '- [[Angular Core]]\n- [[Reattività]]\n',
     'log.md': '## [2026-12-04] ingest | Angular\n',
@@ -102,4 +108,32 @@ test('computeStats e searchVault calcolano metriche e ordinano per rilevanza', (
   assert.equal(hits[1].title, 'RxJS');
   assert.ok(hits[0].score > hits[1].score);
   assert.ok(hits[0].snippets.length >= 1);
+});
+
+test('lintVault rileva intestazioni log.md non conformi e la CLI gestisce opzioni e JSON', (t) => {
+  const dir = createTempVault(t, {
+    'GEMINI.md': '# Schema',
+    'raw/stack/rxjs.md': '# RxJS',
+    'index.md': '- [[RxJS]]\n',
+    'log.md': '## Voce senza data\n',
+    'wiki/tecnologie/RxJS.md': '---\ntitle: RxJS\ntype: tecnologia\ndate: 2026-12-04\ntags: [rxjs]\nsources: [raw/stack/rxjs.md]\n---\nContenuto.\n',
+  });
+
+  const result = lintVault(dir);
+  assert.ok(result.errors.some((e) => e.includes('log.md: intestazione non conforme')));
+
+  const cliPath = path.resolve('scripts/wiki-cli.mjs');
+  const statsJson = JSON.parse(
+    execFileSync(process.execPath, [cliPath, 'stats', '--root', dir, '--json'], { encoding: 'utf8' })
+  );
+  assert.equal(statsJson.wikiPages, 1);
+
+  assert.throws(
+    () => execFileSync(process.execPath, [cliPath, 'search', 'RxJS', '--scope', 'invalid'], { stdio: 'pipe' }),
+    (err) => err.status === 1
+  );
+  assert.throws(
+    () => execFileSync(process.execPath, [cliPath, 'lint', '--root', dir], { stdio: 'pipe' }),
+    (err) => err.status === 1
+  );
 });
