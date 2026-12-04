@@ -1,6 +1,6 @@
 # Schema della Wiki — Stack Frontend PA, Mappe e 3D
 
-Questo file definisce le convenzioni strutturali, le regole di manutenzione e i flussi operativi per mantenere questa knowledge base persistente in **Obsidian + AI CLI** (ispirata al pattern *LLM-Maintained Persistent Wiki* e al *Memex* di Vannevar Bush).
+Questo file definisce le convenzioni strutturali, le regole di manutenzione e i flussi operativi per mantenere questa knowledge base persistente in **Obsidian + AI CLI** (ispirata al pattern **LLM Wiki** di **Andrej Karpathy** e al *Memex* di Vannevar Bush).
 
 ## Principio fondamentale
 

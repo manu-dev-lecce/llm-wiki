@@ -1,14 +1,23 @@
-# AI-Maintained Tech Wiki — Stack Angular 18, Designers Italia, Mappe & 3D
+# LLM Wiki — Knowledge Base Tecnica per Stack Angular, Designers Italia, Mappe & 3D
 
 [![Wiki CI](https://github.com/manu-dev-lecce/llm-wiki/actions/workflows/wiki-ci.yml/badge.svg)](https://github.com/manu-dev-lecce/llm-wiki/actions/workflows/wiki-ci.yml)
 
-Knowledge base persistente in **Obsidian** mantenuta tramite agenti AI secondo il pattern *Compiled Persistent Wiki* (alternativo al RAG tradizionale), corredata da una **CLI Node.js zero-dipendenze** (`scripts/wiki-cli.mjs`) per la verifica automatica dell'integrità del grafo, l'analisi delle metriche e la ricerca locale.
+Knowledge base persistente in **Obsidian** ispirata al pattern **LLM Wiki** di **Andrej Karpathy** (e al concetto di *Memex* di Vannevar Bush), mantenuta incrementalmente da agenti AI e verificata da una **CLI Node.js zero-dipendenze** (`scripts/wiki-cli.mjs`) con test automatici e pipeline CI.
 
 ---
 
-## Perché questo progetto
+## Ispirazione e perché questo progetto
 
-Nei flussi RAG classici, i documenti grezzi vengono recuperati e risintetizzati da zero a ogni domanda senza accumulare conoscenza. Questo repository implementa invece un'architettura a **tre livelli** in cui ogni fonte viene compilata una volta, collegata al grafo di concetti e guide pratiche, e validata automaticamente da script e test in CI.
+Nel RAG tradizionale, un LLM rilegge e risintetizza frammenti di documenti grezzi da zero a ogni domanda senza mai consolidare la conoscenza. Nel pattern **LLM Wiki** proposto da **Andrej Karpathy**, l'agente invece **compila la conoscenza in modo incrementale** dentro una wiki Markdown interconnessa, mantenendo un catalogo strutturato (`index.md`) e un registro cronologico (`log.md`).
+
+Questo repository applica quell'idea a un caso tecnico reale (**frontend Angular 18 per portali PA, mappe GIS e 3D**) aggiungendo controlli deterministici:
+
+| Aspetto | RAG Tradizionale | Gist *LLM Wiki* (Karpathy) | Questa implementazione |
+| :--- | :--- | :--- | :--- |
+| **Memoria tra sessioni** | Nessuna (ri-estrazione ad ogni query) | Wiki Markdown persistente (`wiki/`) | `wiki/` strutturata in `tecnologie/`, `concetti/`, `guide/` + `ADR-001` |
+| **Navigazione** | Embedding / Vector DB | `index.md` + `log.md` letti dall'agente | `index.md`, `log.md` parsabile + ricerca pesata (`npm run search`) |
+| **Integrità del grafo** | Non applicabile | Controllo manuale / prompt `Lint` | Linter automatico su frontmatter, wikilink, orfani, `sources` e `log.md` |
+| **Visualizzazione & CI** | Nessuna | Esplorazione manuale in Obsidian | Esportazione SVG (`npm run graph`), suite `node:test` e GitHub Actions |
 
 ```mermaid
 flowchart LR
@@ -65,7 +74,7 @@ La wiki documenta scelte architetturali e pattern di integrazione per applicazio
 ├── tests/
 │   └── wiki-core.test.mjs   # Suite test con node:test
 └── .github/workflows/
-    └── wiki-ci.yml          # Pipeline CI (test + lint + stats)
+    └── wiki-ci.yml          # Pipeline CI (test + lint + stats + graph)
 ```
 
 ---
